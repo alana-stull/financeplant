@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Default to white — buffer screens override this dynamically */
+html {
+  background-color: #ffffff;
+}
+
+/* Safe area utility — use pt-safe on screens that need breathing room below the status bar */
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
